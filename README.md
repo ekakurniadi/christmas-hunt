@@ -1,8 +1,10 @@
 # Christmas Hunt
 
-It is Christmas Eve, and the village tree needs 20 decorations. Walk through the snow, talk to the villagers, and search the shops and houses. Some decorations are upstairs. Others are a sleigh ride away.
+Explore a snowy 3D village and collect 20 decorations for the Christmas tree.
 
-Christmas Hunt is a first-person 3D game for desktop and mobile browsers. The menus and conversations are in Indonesian.
+Walk through the snow, talk to villagers, and search the shops and houses. Some decorations are upstairs. Others are a sleigh ride away.
+
+You can play in a desktop or mobile browser. The menus and conversations are in Indonesian.
 
 ## How to play
 
