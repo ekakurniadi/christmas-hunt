@@ -1,0 +1,21 @@
+# Local builds, dependencies and test output
+/node_modules/
+/dist/
+/build/
+/Christmas-Hunt.html
+/screenshots/
+/coverage/
+/playwright-report/
+/test-results/
+*.log
+
+# Private workspace files, deployment settings and original recordings
+/.recovery/
+/AGENTS.md
+/art/
+/sound/
+/ops/
+.env
+.env.*
+.DS_Store
+/assets/audio/crowd.mp3
